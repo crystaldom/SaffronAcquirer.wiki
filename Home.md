@@ -1,2 +1,2 @@
 # Welcome to the SaffronAquirer wiki!
-This is basically the code documentation in case you want to write or expand upon the current code sometime in the future.
+This is basically the code documentation in case you want to write or expand upon the current code sometime in the future. It's meant for developers and programmers so if you are a confused player, it is best to refer to the document that I handed out in class, or to check out the README.md or README.txt that may be provided with your copy of the software
