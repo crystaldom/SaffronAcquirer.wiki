@@ -3,7 +3,7 @@ Farmers are the workers that drive the player's saffron farming business. When y
 
 ```farmer(2, 3, 400)```
 
-These values stand for
+These values stand for the following things (in order)
 ```
 The amount of saffron produced in one frequency of time
 The price of 1 farmer
